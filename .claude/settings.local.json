@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ifdb.org)",
+      "Bash(pip install:*)",
+      "Bash(python -c \"from ifdb import IFDBClient; print\\('OK'\\)\")",
+      "Bash(python3 -m pip install -e \".[dev]\" -q)",
+      "Bash(python3 -c \"from ifdb import IFDBClient; print\\('OK'\\)\")",
+      "Bash(python3 -m venv .venv)",
+      "Bash(.venv/bin/pip install:*)",
+      "Bash(.venv/bin/python -c \"from ifdb import IFDBClient; print\\('OK'\\)\")",
+      "Bash(.venv/bin/python:*)"
+    ]
+  }
+}
